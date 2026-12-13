@@ -252,8 +252,10 @@
   transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
 }
 
-.hw-iw .hw-iw__go:hover .hw-iw__mark {
-  transform: scale(1.08);
+@media (hover: hover) {
+  .hw-iw .hw-iw__go:hover .hw-iw__mark {
+    transform: scale(1.08);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
