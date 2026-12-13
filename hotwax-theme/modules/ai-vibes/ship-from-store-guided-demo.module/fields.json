@@ -52,7 +52,7 @@
   "id" : "cds_points",
   "name" : "points",
   "label" : "Ship points",
-  "help_text" : "Three points above the demo. The icons stay in this order: warehouses, stores, same-day delivery.",
+  "help_text" : "Three points above the demo. Each point can pick its own icon. Leave it on 'By position' to keep the order warehouse, store, car.",
   "required" : false,
   "locked" : false,
   "occurrence" : {
@@ -81,6 +81,17 @@
     "type" : "text",
     "display_width" : null,
     "default" : ""
+  }, {
+    "id" : "cds_point_icon",
+    "name" : "icon",
+    "label" : "Icon",
+    "required" : false,
+    "locked" : false,
+    "display" : "select",
+    "choices" : [ [ "position", "By position (warehouse, store, car)" ], [ "business-outline", "Warehouse" ], [ "storefront-outline", "Store" ], [ "car-outline", "Car" ], [ "list-outline", "List" ], [ "pricetag-outline", "Price tag" ], [ "mail-outline", "Mail" ] ],
+    "type" : "choice",
+    "display_width" : null,
+    "default" : "position"
   } ],
   "tab" : "CONTENT",
   "expanded" : false,
