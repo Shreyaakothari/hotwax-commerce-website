@@ -345,6 +345,62 @@
     }
   } ]
 }, {
+  "id" : "iw_hub",
+  "name" : "hub",
+  "label" : "HotWax hex",
+  "help_text" : "The HotWax hex in the middle of the logos.",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "iw_hub_link",
+    "name" : "link",
+    "label" : "Link",
+    "help_text" : "Optional. Makes the HotWax hex open this page, for example the HotWax integrations guide. Alt text is needed when you add a link.",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "type" : "EXTERNAL",
+        "href" : "",
+        "content_id" : null
+      },
+      "open_in_new_tab" : true,
+      "no_follow" : false
+    }
+  }, {
+    "id" : "iw_hub_alt",
+    "name" : "alt",
+    "label" : "Alt text",
+    "help_text" : "What the link opens, for example HotWax integrations guide.",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "link" : {
+      "url" : {
+        "type" : "EXTERNAL",
+        "href" : "",
+        "content_id" : null
+      },
+      "open_in_new_tab" : true,
+      "no_follow" : false
+    },
+    "alt" : ""
+  }
+}, {
   "id" : "iw_entries",
   "name" : "entries",
   "label" : "Items",

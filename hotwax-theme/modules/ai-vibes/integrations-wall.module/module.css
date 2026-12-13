@@ -244,6 +244,11 @@
   inset: 4px;
 }
 
+.hw-iw .hw-iw__go:hover > .hw-iw__ring > .hw-iw__tile,
+.hw-iw .hw-iw__go:focus-visible > .hw-iw__ring > .hw-iw__tile {
+  inset: 4px;
+}
+
 @media (forced-colors: active) {
   .hw-iw .hw-iw__go:focus-visible {
     background: Highlight;
