@@ -253,6 +253,10 @@
   .hw-iw .hw-iw__go:focus-visible {
     background: Highlight;
   }
+
+  .hw-iw .hw-iw__go:focus-visible > .hw-iw__ring {
+    background: Highlight;
+  }
 }
 
 .hw-iw--compact .hw-iw__box {
