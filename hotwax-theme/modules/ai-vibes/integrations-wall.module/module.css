@@ -244,9 +244,22 @@
   inset: 4px;
 }
 
-.hw-iw .hw-iw__go:hover > .hw-iw__ring > .hw-iw__tile,
 .hw-iw .hw-iw__go:focus-visible > .hw-iw__ring > .hw-iw__tile {
   inset: 4px;
+}
+
+.hw-iw .hw-iw__go .hw-iw__mark {
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.hw-iw .hw-iw__go:hover .hw-iw__mark {
+  transform: scale(1.08);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hw-iw .hw-iw__go .hw-iw__mark {
+    transition: none;
+  }
 }
 
 @media (forced-colors: active) {
