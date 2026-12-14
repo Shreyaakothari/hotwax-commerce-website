@@ -89,6 +89,9 @@
     "locked" : false,
     "display" : "select",
     "choices" : [ [ "position", "By position (warehouse, store, car)" ], [ "business-outline", "Warehouse" ], [ "storefront-outline", "Store" ], [ "car-outline", "Car" ], [ "list-outline", "List" ], [ "pricetag-outline", "Price tag" ], [ "mail-outline", "Mail" ] ],
+    "multiple" : false,
+    "reordering_enabled" : true,
+    "preset" : null,
     "type" : "choice",
     "display_width" : null,
     "default" : "position"
