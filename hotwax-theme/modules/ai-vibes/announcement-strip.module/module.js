@@ -8,34 +8,39 @@
     el.setAttribute('data-hw-ready', '');
     var start = Number(el.getAttribute('data-start')) || 0;
     var end = Number(el.getAttribute('data-end')) || 0;
-    var now = Date.now();
     var title = el.querySelector('[data-hw-ann-title]');
     var count = el.querySelector('[data-hw-ann-count]');
 
-    if (end && now > end) {
-      el.hidden = true;
-      return;
-    }
-    if (start && now >= start) {
-      var live = title && title.getAttribute('data-live');
-      if (live) {
-        title.textContent = live;
-        el.setAttribute('aria-label', live);
+    function update() {
+      var now = Date.now();
+      if (end && now > end) {
+        el.hidden = true;
+        return;
       }
-      if (count) count.remove();
-      return;
-    }
-    if (count && !(start > now)) {
-      count.remove();
-      return;
-    }
-    if (count) {
+      if (start && now >= start) {
+        var live = title && title.getAttribute('data-live');
+        if (live) {
+          title.textContent = live;
+          el.setAttribute('aria-label', live);
+        }
+        if (count) count.remove();
+        return;
+      }
+      if (!count) return;
+      if (!start) {
+        count.remove();
+        return;
+      }
       var ms = start - now;
       count.querySelector('[data-d]').textContent = pad(Math.floor(ms / 864e5));
       count.querySelector('[data-h]').textContent = pad(Math.floor(ms / 36e5) % 24);
       count.querySelector('[data-m]').textContent = pad(Math.floor(ms / 6e4) % 60);
+      count.querySelector('[data-s]').textContent = pad(Math.floor(ms / 1e3) % 60);
       count.classList.add('is-ready');
+      setTimeout(update, (ms % 1000) + 5);
     }
+
+    update();
   }
 
   function initAll() {

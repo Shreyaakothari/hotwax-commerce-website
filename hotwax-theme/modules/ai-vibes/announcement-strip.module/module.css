@@ -33,7 +33,7 @@
   align-items: center;
   justify-content: center;
   gap: 48px;
-  max-width: 1180px;
+  max-width: 1260px;
   margin: 0 auto;
   box-sizing: border-box;
   min-height: 70px;
@@ -108,7 +108,7 @@
   color: var(--color-primary, #ec2227);
 }
 
-@media (max-width: 1199px) {
+@media (max-width: 1279px) {
   .hw-ann__detail {
     display: block;
   }
@@ -147,7 +147,7 @@
 
   .hw-ann__side {
     flex-wrap: wrap;
-    gap: 10px 12px;
+    gap: 10px 8px;
   }
 
   .hw-ann__count {
@@ -156,11 +156,17 @@
 
   .hw-ann__unit {
     gap: 3px;
-    padding: 6px 7px;
+    padding: 6px 4px;
     font-size: 11px;
   }
 
   .hw-ann__unit b {
     font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hw-ann__unit--sec {
+    display: none;
   }
 }
