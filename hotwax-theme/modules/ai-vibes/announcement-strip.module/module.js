@@ -10,6 +10,7 @@
     var end = Number(el.getAttribute('data-end')) || 0;
     var title = el.querySelector('[data-hw-ann-title]');
     var count = el.querySelector('[data-hw-ann-count]');
+    var sec = el.querySelector('[data-s]');
 
     function update() {
       var now = Date.now();
@@ -35,7 +36,7 @@
       count.querySelector('[data-d]').textContent = pad(Math.floor(ms / 864e5));
       count.querySelector('[data-h]').textContent = pad(Math.floor(ms / 36e5) % 24);
       count.querySelector('[data-m]').textContent = pad(Math.floor(ms / 6e4) % 60);
-      count.querySelector('[data-s]').textContent = pad(Math.floor(ms / 1e3) % 60);
+      if (sec) sec.textContent = pad(Math.floor(ms / 1e3) % 60);
       count.classList.add('is-ready');
       setTimeout(update, (ms % 1000) + 5);
     }
