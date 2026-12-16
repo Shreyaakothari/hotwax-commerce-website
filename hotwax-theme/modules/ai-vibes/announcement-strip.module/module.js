@@ -25,6 +25,7 @@
           el.setAttribute('aria-label', live);
         }
         if (count) count.remove();
+        if (end) setTimeout(update, Math.min(end - now + 5, 6e4));
         return;
       }
       if (!count) return;
